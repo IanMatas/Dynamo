@@ -1,5 +1,7 @@
 # Wave Hall — Dynamo for Revit 2026
 
+> Also in this repository: **The Healing Garden**, a neighbourhood park in Ajman (landscape plan, zoning, 3D preview and a Revit 2026 Dynamo graph). See [HEALING_GARDEN.md](HEALING_GARDEN.md).
+
 A reference-inspired architectural concept model with a broad, elevated crossing roof ribbon sweeping over a flowing oval hall, central skylight and grid, panelled facades, glazed entrance with fins, support piers, and ground slab.
 
 **Overall dimensions: 130 m long × 75 m wide × 40 m maximum height.** These are the overall geometry bounds, measured from ground at Z = 0. X is length; Y is width. The model is centred on the Revit internal origin. The photos are interpreted conceptually; their exact geometry cannot be recovered from perspective images alone.
